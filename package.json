@@ -1,0 +1,72 @@
+{
+  "name": "mii-virtual-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MII 高中理科虚拟实验室：物理、化学、生物可交互仿真实验平台",
+  "author": "MII Virtual Lab",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 80",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 80",
+    "test": "vitest run --no-file-parallelism",
+    "icons": "node scripts/generate-icons.mjs",
+    "electron": "electron .",
+    "icon": "electron scripts/build-icon.cjs",
+    "dist": "vite build && electron-builder --win",
+    "dist:dir": "vite build && electron-builder --win --dir"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.5",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^31.7.7",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  },
+  "build": {
+    "appId": "com.mii.virtuallab",
+    "productName": "MII Virtual Lab",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "MII Virtual Lab",
+      "artifactName": "MII-Virtual-Lab-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "MII-Virtual-Lab-${version}-portable.${ext}"
+    }
+  }
+}

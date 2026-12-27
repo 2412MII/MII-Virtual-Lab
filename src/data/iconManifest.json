@@ -1,0 +1,511 @@
+{
+  "version": 1,
+  "count": 101,
+  "icons": {
+    "tuning-fork": {
+      "file": "tuning-fork.svg",
+      "alt": "音叉与振动声波线稿图标",
+      "category": "equipment"
+    },
+    "oscilloscope": {
+      "file": "oscilloscope.svg",
+      "alt": "示波器与波形显示屏图标",
+      "category": "equipment"
+    },
+    "microphone": {
+      "file": "microphone.svg",
+      "alt": "麦克风线稿图标",
+      "category": "equipment"
+    },
+    "light-source": {
+      "file": "light-source.svg",
+      "alt": "光源灯泡与光线线稿图标",
+      "category": "equipment"
+    },
+    "optics-bench": {
+      "file": "optics-bench.svg",
+      "alt": "光具座与光路实验图标",
+      "category": "equipment"
+    },
+    "lens": {
+      "file": "lens.svg",
+      "alt": "凸透镜与光路图标",
+      "category": "equipment"
+    },
+    "prism": {
+      "file": "prism.svg",
+      "alt": "三棱镜与色散图标",
+      "category": "equipment"
+    },
+    "polarizer": {
+      "file": "polarizer.svg",
+      "alt": "偏振片与偏振光图标",
+      "category": "equipment"
+    },
+    "thermometer": {
+      "file": "thermometer.svg",
+      "alt": "温度计线稿图标",
+      "category": "equipment"
+    },
+    "calorimeter": {
+      "file": "calorimeter.svg",
+      "alt": "量热器与温度测量图标",
+      "category": "equipment"
+    },
+    "barometer": {
+      "file": "barometer.svg",
+      "alt": "气压计表盘线稿图标",
+      "category": "equipment"
+    },
+    "timer": {
+      "file": "timer.svg",
+      "alt": "打点计时器与秒表图标",
+      "category": "equipment"
+    },
+    "track": {
+      "file": "track.svg",
+      "alt": "气垫导轨与滑块图标",
+      "category": "equipment"
+    },
+    "force-meter": {
+      "file": "force-meter.svg",
+      "alt": "弹簧测力计与力传感器图标",
+      "category": "equipment"
+    },
+    "weights": {
+      "file": "weights.svg",
+      "alt": "砝码组线稿图标",
+      "category": "equipment"
+    },
+    "cart": {
+      "file": "cart.svg",
+      "alt": "实验小车线稿图标",
+      "category": "equipment"
+    },
+    "incline": {
+      "file": "incline.svg",
+      "alt": "斜面与滑块线稿图标",
+      "category": "equipment"
+    },
+    "table": {
+      "file": "table.svg",
+      "alt": "实验桌（力学平台）线稿图标",
+      "category": "equipment"
+    },
+    "pulley": {
+      "file": "pulley.svg",
+      "alt": "滑轮与悬挂重物图标",
+      "category": "equipment"
+    },
+    "pendulum": {
+      "file": "pendulum.svg",
+      "alt": "单摆线稿图标",
+      "category": "equipment"
+    },
+    "balance": {
+      "file": "balance.svg",
+      "alt": "等臂天平线稿图标",
+      "category": "equipment"
+    },
+    "ruler": {
+      "file": "ruler.svg",
+      "alt": "刻度尺线稿图标",
+      "category": "equipment"
+    },
+    "caliper": {
+      "file": "caliper.svg",
+      "alt": "游标卡尺线稿图标",
+      "category": "equipment"
+    },
+    "power": {
+      "file": "power.svg",
+      "alt": "学生电源与电池组图标",
+      "category": "equipment"
+    },
+    "switch": {
+      "file": "switch.svg",
+      "alt": "单刀开关线稿图标",
+      "category": "equipment"
+    },
+    "bulb": {
+      "file": "bulb.svg",
+      "alt": "小灯泡线稿图标",
+      "category": "equipment"
+    },
+    "resistor": {
+      "file": "resistor.svg",
+      "alt": "定值电阻与电阻箱图标",
+      "category": "equipment"
+    },
+    "rheostat": {
+      "file": "rheostat.svg",
+      "alt": "滑动变阻器线稿图标",
+      "category": "equipment"
+    },
+    "meter": {
+      "file": "meter.svg",
+      "alt": "电流表电压表表盘图标",
+      "category": "equipment"
+    },
+    "capacitor": {
+      "file": "capacitor.svg",
+      "alt": "电容器线稿图标",
+      "category": "equipment"
+    },
+    "coil": {
+      "file": "coil.svg",
+      "alt": "线圈与电感器线稿图标",
+      "category": "equipment"
+    },
+    "diode": {
+      "file": "diode.svg",
+      "alt": "二极管与三极管图标",
+      "category": "equipment"
+    },
+    "transformer": {
+      "file": "transformer.svg",
+      "alt": "变压器与铁芯线圈图标",
+      "category": "equipment"
+    },
+    "motor": {
+      "file": "motor.svg",
+      "alt": "电动机转子线稿图标",
+      "category": "equipment"
+    },
+    "magnet": {
+      "file": "magnet.svg",
+      "alt": "蹄形磁铁与磁极图标",
+      "category": "equipment"
+    },
+    "solenoid": {
+      "file": "solenoid.svg",
+      "alt": "通电螺线管与磁场图标",
+      "category": "equipment"
+    },
+    "sensor": {
+      "file": "sensor.svg",
+      "alt": "磁传感器与探头图标",
+      "category": "equipment"
+    },
+    "particle": {
+      "file": "particle.svg",
+      "alt": "带电粒子与轨迹图标",
+      "category": "equipment"
+    },
+    "cyclotron": {
+      "file": "cyclotron.svg",
+      "alt": "回旋加速器简化图标",
+      "category": "equipment"
+    },
+    "field-board": {
+      "file": "field-board.svg",
+      "alt": "磁感线演示板图标",
+      "category": "equipment"
+    },
+    "test-tube": {
+      "file": "test-tube.svg",
+      "alt": "试管与溶液图标",
+      "category": "equipment"
+    },
+    "beaker": {
+      "file": "beaker.svg",
+      "alt": "烧杯与液体图标",
+      "category": "equipment"
+    },
+    "flask": {
+      "file": "flask.svg",
+      "alt": "烧瓶与锥形瓶图标",
+      "category": "equipment"
+    },
+    "cylinder": {
+      "file": "cylinder.svg",
+      "alt": "量筒与容量瓶图标",
+      "category": "equipment"
+    },
+    "volumetric-flask": {
+      "file": "volumetric-flask.svg",
+      "alt": "容量瓶与定容刻度图标",
+      "category": "equipment"
+    },
+    "burette": {
+      "file": "burette.svg",
+      "alt": "滴定管与液滴图标",
+      "category": "equipment"
+    },
+    "pipette": {
+      "file": "pipette.svg",
+      "alt": "移液管与胶头滴管图标",
+      "category": "equipment"
+    },
+    "funnel": {
+      "file": "funnel.svg",
+      "alt": "漏斗与分液漏斗图标",
+      "category": "equipment"
+    },
+    "condenser": {
+      "file": "condenser.svg",
+      "alt": "冷凝管与冷凝水图标",
+      "category": "equipment"
+    },
+    "burner": {
+      "file": "burner.svg",
+      "alt": "酒精灯与本生灯火焰图标",
+      "category": "equipment"
+    },
+    "ph-meter": {
+      "file": "ph-meter.svg",
+      "alt": "pH计与电导率仪图标",
+      "category": "equipment"
+    },
+    "electrode": {
+      "file": "electrode.svg",
+      "alt": "电极与电解池图标",
+      "category": "equipment"
+    },
+    "cell": {
+      "file": "cell.svg",
+      "alt": "原电池与电解池装置图标",
+      "category": "equipment"
+    },
+    "gas-bottle": {
+      "file": "gas-bottle.svg",
+      "alt": "集气瓶与洗气瓶图标",
+      "category": "equipment"
+    },
+    "glass-rod": {
+      "file": "glass-rod.svg",
+      "alt": "玻璃棒与磁力搅拌图标",
+      "category": "equipment"
+    },
+    "stand": {
+      "file": "stand.svg",
+      "alt": "铁架台与滴定夹图标",
+      "category": "equipment"
+    },
+    "crucible": {
+      "file": "crucible.svg",
+      "alt": "坩埚与蒸发皿图标",
+      "category": "equipment"
+    },
+    "centrifuge": {
+      "file": "centrifuge.svg",
+      "alt": "离心机线稿图标",
+      "category": "equipment"
+    },
+    "fume-hood": {
+      "file": "fume-hood.svg",
+      "alt": "通风橱线稿图标",
+      "category": "equipment"
+    },
+    "safety": {
+      "file": "safety.svg",
+      "alt": "安全淋浴与洗眼器图标",
+      "category": "equipment"
+    },
+    "reagent-acid": {
+      "file": "reagent-acid.svg",
+      "alt": "酸类试剂瓶图标",
+      "category": "equipment"
+    },
+    "reagent-base": {
+      "file": "reagent-base.svg",
+      "alt": "碱类试剂瓶图标",
+      "category": "equipment"
+    },
+    "reagent-salt": {
+      "file": "reagent-salt.svg",
+      "alt": "盐类试剂瓶图标",
+      "category": "equipment"
+    },
+    "reagent-indicator": {
+      "file": "reagent-indicator.svg",
+      "alt": "酸碱指示剂瓶图标",
+      "category": "equipment"
+    },
+    "reagent-organic": {
+      "file": "reagent-organic.svg",
+      "alt": "有机试剂瓶图标",
+      "category": "equipment"
+    },
+    "reagent-solid": {
+      "file": "reagent-solid.svg",
+      "alt": "固体药品与锌粒图标",
+      "category": "equipment"
+    },
+    "water-bath": {
+      "file": "water-bath.svg",
+      "alt": "恒温水浴锅图标",
+      "category": "equipment"
+    },
+    "stirrer": {
+      "file": "stirrer.svg",
+      "alt": "磁力搅拌器与摇床图标",
+      "category": "equipment"
+    },
+    "microscope": {
+      "file": "microscope.svg",
+      "alt": "光学显微镜线稿图标",
+      "category": "equipment"
+    },
+    "slide": {
+      "file": "slide.svg",
+      "alt": "载玻片盖玻片与细胞图标",
+      "category": "equipment"
+    },
+    "dissect": {
+      "file": "dissect.svg",
+      "alt": "解剖刀剪与镊子图标",
+      "category": "equipment"
+    },
+    "petri-dish": {
+      "file": "petri-dish.svg",
+      "alt": "培养皿与菌落图标",
+      "category": "equipment"
+    },
+    "pcr": {
+      "file": "pcr.svg",
+      "alt": "PCR仪与热循环图标",
+      "category": "equipment"
+    },
+    "electrophoresis": {
+      "file": "electrophoresis.svg",
+      "alt": "电泳仪与凝胶条带图标",
+      "category": "equipment"
+    },
+    "gel-imager": {
+      "file": "gel-imager.svg",
+      "alt": "凝胶成像仪与条带图标",
+      "category": "equipment"
+    },
+    "spectrophotometer": {
+      "file": "spectrophotometer.svg",
+      "alt": "分光光度计线稿图标",
+      "category": "equipment"
+    },
+    "incubator": {
+      "file": "incubator.svg",
+      "alt": "恒温培养箱线稿图标",
+      "category": "equipment"
+    },
+    "shaker": {
+      "file": "shaker.svg",
+      "alt": "恒温摇床线稿图标",
+      "category": "equipment"
+    },
+    "clean-bench": {
+      "file": "clean-bench.svg",
+      "alt": "超净工作台线稿图标",
+      "category": "equipment"
+    },
+    "autoclave": {
+      "file": "autoclave.svg",
+      "alt": "高压蒸汽灭菌锅图标",
+      "category": "equipment"
+    },
+    "fridge": {
+      "file": "fridge.svg",
+      "alt": "冰箱与低温保存图标",
+      "category": "equipment"
+    },
+    "hemocytometer": {
+      "file": "hemocytometer.svg",
+      "alt": "血细胞计数板图标",
+      "category": "equipment"
+    },
+    "loop": {
+      "file": "loop.svg",
+      "alt": "无菌接种环与微生物图标",
+      "category": "equipment"
+    },
+    "plant-chamber": {
+      "file": "plant-chamber.svg",
+      "alt": "植物培养箱与幼苗图标",
+      "category": "equipment"
+    },
+    "greenhouse": {
+      "file": "greenhouse.svg",
+      "alt": "温室与农场设施图标",
+      "category": "equipment"
+    },
+    "pea": {
+      "file": "pea.svg",
+      "alt": "豌豆荚与孟德尔遗传图标",
+      "category": "equipment"
+    },
+    "corn": {
+      "file": "corn.svg",
+      "alt": "玉米果穗与籽粒图标",
+      "category": "equipment"
+    },
+    "fruit-fly": {
+      "file": "fruit-fly.svg",
+      "alt": "果蝇模式生物图标",
+      "category": "equipment"
+    },
+    "onion": {
+      "file": "onion.svg",
+      "alt": "洋葱表皮与质壁分离图标",
+      "category": "equipment"
+    },
+    "spirogyra": {
+      "file": "spirogyra.svg",
+      "alt": "水绵与螺旋叶绿体图标",
+      "category": "equipment"
+    },
+    "microbe": {
+      "file": "microbe.svg",
+      "alt": "微生物菌落与生长曲线图标",
+      "category": "equipment"
+    },
+    "farm-tools": {
+      "file": "farm-tools.svg",
+      "alt": "授粉去雄与农场育种工具图标",
+      "category": "equipment"
+    },
+    "dna": {
+      "file": "dna.svg",
+      "alt": "DNA双螺旋与遗传图标",
+      "category": "equipment"
+    },
+    "reactor": {
+      "file": "reactor.svg",
+      "alt": "化工反应器与合成塔图标",
+      "category": "equipment"
+    },
+    "tower": {
+      "file": "tower.svg",
+      "alt": "精馏塔与吸收塔图标",
+      "category": "equipment"
+    },
+    "heat-exchanger": {
+      "file": "heat-exchanger.svg",
+      "alt": "换热器与冷热流体图标",
+      "category": "equipment"
+    },
+    "compressor": {
+      "file": "compressor.svg",
+      "alt": "压缩机与气体增压图标",
+      "category": "equipment"
+    },
+    "control-panel": {
+      "file": "control-panel.svg",
+      "alt": "化工流程 DCS 控制台图标",
+      "category": "equipment"
+    },
+    "storage-tank": {
+      "file": "storage-tank.svg",
+      "alt": "储罐与液体原料储存图标",
+      "category": "equipment"
+    },
+    "pipe-valve": {
+      "file": "pipe-valve.svg",
+      "alt": "化工管路与阀门图标",
+      "category": "equipment"
+    },
+    "placeholder": {
+      "file": "placeholder.svg",
+      "alt": "器材贴图缺失占位图",
+      "category": "system"
+    }
+  }
+}
